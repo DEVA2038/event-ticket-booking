@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+*.db
+*.db-shm
+*.db-wal
+.coverage
+.pytest_cache/
+node_modules/
+dist/
+coverage/
+
+.ruff_cache/
+test-results/
+playwright-report/
